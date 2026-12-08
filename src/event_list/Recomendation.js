@@ -26,7 +26,7 @@ const EventList = ({event}) => {
         <article className="card" key={event.idEvent}>
           <img
             className="card__background"
-            src={`http://localhost:8888/EVENT-SERVICE/${event.imagePath}`}
+            src={`http://localhost:8888/event-service/${event.imagePath}`}
             
             alt="Photo of Cartagena's cathedral"
             width="1920"

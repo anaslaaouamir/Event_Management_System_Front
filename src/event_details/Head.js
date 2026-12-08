@@ -34,7 +34,7 @@ const Head = ({ event , client}) => {
             <header className="site-header">
                 <div className="overlay">
                     <img 
-                        src={`http://localhost:8888/EVENT-SERVICE/${event.imagePath}`} 
+                        src={`http://localhost:8888/event-service/${event.imagePath}`} 
                         alt={event.title} 
                         className="header-image"
                     />

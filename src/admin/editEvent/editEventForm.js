@@ -45,7 +45,7 @@ const EditEventForm = ({ event, classes, token, events, setEvents, setAlert }) =
   
     try {
       const response = await axios.put(
-        `http://localhost:8888/EVENT-SERVICE/events/${event.idEvent}`,
+        `http://localhost:8888/event-service/events/${event.idEvent}`,
         {
           title,
           location,

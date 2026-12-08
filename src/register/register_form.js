@@ -23,7 +23,7 @@ const RegisterForm = ({setAlert}) => {
         setError(''); // reset error
 
         try {
-            const response = await axios.post('http://localhost:8888/CLIENT-SERVICE/register', {
+            const response = await axios.post('http://localhost:8888/client-service/register', {
                 username: username,
                 password: password,
                 email:email,

@@ -35,7 +35,7 @@ const EditEvent = () => {
 			id="booking"
 			className="section"
 			style={{
-				backgroundImage: `url(http://localhost:8888/EVENT-SERVICE/${event.imagePath})`,
+				backgroundImage: `url(http://localhost:8888/event-service/${event.imagePath})`,
 				backgroundSize: "cover",
 				backgroundPosition: "center",
 				height: "1000px",   // ⬅️ fixed height

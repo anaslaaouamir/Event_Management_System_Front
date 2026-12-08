@@ -16,7 +16,7 @@ const AddClassForm =({event,token,events,setEvents,setAlert})=>{
         try {
 
             const response = await axios.post(
-                "http://localhost:8888/EVENT-SERVICE/classes",
+                "http://localhost:8888/event-service/classes",
                 {
                      className,
                      description: descriptionClass,

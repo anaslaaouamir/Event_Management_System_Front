@@ -14,7 +14,7 @@ const Events = ({reservations, setReservations,token, events, setEvents}) =>{
         try {
 
             const response = await axios.delete(
-                `http://localhost:8888/RESERVATION-RESERVATION/reservations/${id}`,
+                `http://localhost:8888/reservation-service/reservations/${id}`,
                 {
                     headers: { Authorization: `Bearer ${token}` }
                 }
@@ -78,7 +78,7 @@ const Events = ({reservations, setReservations,token, events, setEvents}) =>{
 						    	<td>
                                 <div
                                     className="img1"
-                                    style={{ backgroundImage: `url(http://localhost:8888/EVENT-SERVICE/${event.imagePath})` }}>
+                                    style={{ backgroundImage: `url(http://localhost:8888/event-service/${event.imagePath})` }}>
                                 </div>
 
 						    	</td>

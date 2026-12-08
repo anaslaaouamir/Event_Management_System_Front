@@ -20,7 +20,7 @@ const LoginForm = ({login,setAlert}) => {
         setError(''); // reset error
 
         try {
-            const response = await axios.post('http://localhost:8888/CLIENT-SERVICE/login', {
+            const response = await axios.post('http://localhost:8888/client-service/login', {
                 username: username,
                 password: password
             }, {

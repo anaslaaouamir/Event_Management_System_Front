@@ -36,7 +36,7 @@ const ReserverForm = ({ event, classes, token, setEvents, alert, setAlert }) => 
                 getNowDateTime())
               
             const response = await axios.post(
-                "http://localhost:8888/RESERVATION-SERVICE/reservations",
+                "http://localhost:8888/reservation-service/reservations",
                 {
                     idClient: client.idClient,   // ✅ use client id
                     idEvent: event.idEvent,

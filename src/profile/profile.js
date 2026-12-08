@@ -32,7 +32,7 @@ const Profile = () => {
       try {
 
         const response = await axios.put(
-          `http://localhost:8888/CLIENT-SERVICE/clients/${client.idClient}`,
+          `http://localhost:8888/client-service/clients/${client.idClient}`,
           {
             name,
             email,

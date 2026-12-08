@@ -22,7 +22,7 @@ const AddEventForm = ({events,setEvents,token,alert,setAlert}) =>{
         try {
 
             const response = await axios.post(
-                "http://localhost:8888/EVENT-SERVICE/events",
+                "http://localhost:8888/event-service/events",
                 {
                      title,
                      location,

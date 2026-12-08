@@ -37,7 +37,7 @@ const EventList = ({ event, client, setEvents, events, token, reservations, setR
     try{
 
       const response = await axios.delete(
-        `http://localhost:8888/EVENT-SERVICE/events/${id}`,
+        `http://localhost:8888/event-service/events/${id}`,
         {
             headers: { Authorization: `Bearer ${token}` }
         }
@@ -74,7 +74,7 @@ const EventList = ({ event, client, setEvents, events, token, reservations, setR
         <article className="card" key={event.idEvent}>
           <img
             className="card__background"
-            src={`http://localhost:8888/EVENT-SERVICE/${event.imagePath}`}
+            src={`http://localhost:8888/event-service/${event.imagePath}`}
             
             alt="Photo of Cartagena's cathedral"
             width="1920"
